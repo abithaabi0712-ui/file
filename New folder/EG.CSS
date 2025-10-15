@@ -1,0 +1,20 @@
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: black;
+}
+body{
+background-color: beige;
+}
+.A{
+    color: blueviolet;
+    font-size: large;
+    font-weight: bold;
+    line-height: 1.5rem;
+}
+#B{
+    background-color: aqua;
+    border: 2px solid black;
+    padding: 10px;
+    padding-top: 6px;
+    margin: 10px;
+}

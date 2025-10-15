@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>JavaScript DOM Manipulation</title>
+    <style>
+        .highligth {
+            color: hotpink;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div id="content">
+        <p id="message">Click the button to change</p>
+    </div>
+
+    <button onclick="changeMessage()">Change Message</button>
+    <button onclick="Add NewElement()">Add New Element</button>
+    <script>
+        function changeMessage(){}
+
+        function changeMessage() {
+            let messageElement = document.getElementById("message");  
+            messageElement.textContent = "Message changed using textContent.";
+            messageElement.innerHTML += "<br>Added using innerHTML.";   
+            messageElement.style.color = "blue";
+            messageElement.style.fontSize = "1.2em";
+}
+
+    </script>
+</body>
+</html>

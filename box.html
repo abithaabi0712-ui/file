@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple card layout</title>
+<style>
+    body{
+        display:flex;
+        flex-wrap:wrap;
+    }
+    #a div{
+        width: 300px;
+        border: 8px solid rgb(12, 2, 2);
+        padding:10px;
+        margin: 30px;
+        font-size: large;
+        font-family: 'Times New Roman', Times, serif;
+        border-radius: 10px;
+    }
+    #a{
+        width: 800px;
+        margin:25px;
+        padding:15px;
+        display:flex;
+        flex-direction: row;
+        gap:15px;
+    }
+    @media (max-width:700px){
+        #a{
+            flex-direction:column;
+        }
+    }
+    </style>
+    </head>
+<body>
+    <div id="a">
+    <div>
+    <h2>Flower</h2>
+    <p>Flower content refers to the various components, structures, and functions of flowers, which are the reproductive organs of flowering plants. </p>
+    <img src="flower.jpg" width="250" height="250"></div>
+    <div>
+        <h3>Cute</h3>
+        <p>Cute image content includes pictures of babies, animals like puppies, kittens, and bunnies, along with cute cartoon illustrations, food, and patterned designs.</p>
+        <img src="download.jpg" width="250" height="250">
+    </div>
+    </div>
+</body>
+</html>
